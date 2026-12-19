@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generated": "2026-12-19 09:50",
+  "generated": "2026-12-19 11:07",
   "tz": "Asia/Taipei",
-  "last_success": "2026-12-19 09:50",
+  "last_success": "2026-12-19 11:07",
   "update_error": null,
   "partial": false,
   "advice": false,
@@ -43,7 +43,7 @@
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "159941",
@@ -62,11 +62,11 @@
       "rt_premium": 13.95,
       "price": 1.582,
       "price_date": "2026-12-18",
-      "price_time": "15:35",
+      "price_time": "16:29",
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "513300",
@@ -89,7 +89,7 @@
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "159501",
@@ -108,11 +108,11 @@
       "rt_premium": 14.83,
       "price": 2.005,
       "price_date": "2026-12-18",
-      "price_time": "15:35",
+      "price_time": "16:29",
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "159659",
@@ -131,11 +131,11 @@
       "rt_premium": 14.0,
       "price": 2.291,
       "price_date": "2026-12-18",
-      "price_time": "15:35",
+      "price_time": "16:29",
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "513500",
@@ -158,7 +158,7 @@
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "513650",
@@ -181,7 +181,7 @@
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "159655",
@@ -200,11 +200,11 @@
       "rt_premium": 6.72,
       "price": 1.906,
       "price_date": "2026-12-18",
-      "price_time": "15:35",
+      "price_time": "16:29",
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     },
     {
       "code": "159612",
@@ -227,7 +227,7 @@
       "subscription": "unknown",
       "subscription_detail": "qdiilimit 场内表没有申购或限额列。未知，不当成正常。场外联接基金的暂停或限额不拿来推断这只 ETF。",
       "stale": false,
-      "last_success": "2026-12-19 09:50"
+      "last_success": "2026-12-19 11:07"
     }
   ],
   "themes": {
@@ -313,7 +313,7 @@
     }
   },
   "history_gap": "T-1 和 EST 只积累本站抓到的观察。不足 30 个交易日时，图下面写明还差多少。收盘价÷公布净值的较长历史在原来的溢价图里，定义不同，不能当成这两列的过去。",
-  "last_attempt": "2026-12-19 09:50",
+  "last_attempt": "2026-12-19 11:07",
   "history_days": {
     "t1": 31,
     "official": 30,
